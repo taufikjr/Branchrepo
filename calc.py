@@ -20,4 +20,21 @@ print('Calculator Example')
 fnum = float(input('enter first number: '))
 snum = float(input('enter second number: '))
 print('Result after addition: ', add(fnum, snum))
+print('Select Operation: ')
+print('1.Add')
+print('2.Sub')
+print('3.Multi')
+print('4.Div')
 
+choice = input('Enter Choice 1/2/3/4 : ')
+match choice:
+    case "1":
+        print('Addition Result: ', add(fnum, snum))
+    case "2":
+        print('Subtraction Result: ', sub(fnum, snum))
+    case "3":
+        ('Multiplication Result: ', multi(fnum, snum))
+    case "4":
+        ('Division Result: ', div(fnum, snum))
+    case _:
+        print('Invalid Choice')
